@@ -1,0 +1,10 @@
+pymupdf
+qdrant-client
+fastembed
+sentence-transformers
+google-genai
+python-dotenv
+fastapi
+uvicorn
+streamlit
+requests
